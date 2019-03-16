@@ -1,6 +1,6 @@
 Welcome to the Acheron Project Wiki!
 
-This Wiki is the documentation, usage and guidelines for design and use of the resources in the project.
+This Wiki amasses the documentation, usage and guidelines for design and use of the resources in the project.
 
 To know more about the project, see the [Introduction and overview page](https://github.com/Gondolindrim/AcheronProject/wiki/Introduction-and-overview).
 
