@@ -14,4 +14,5 @@ If you want to contact me (Gondolindrim) please see the [Contacts page](https://
 * [Hammerhead](https://github.com/Gondolindrim/Hammerhead)
 * [ArcticPCB](https://github.com/Gondolindrim/ArcticPCB)
 * [KeebsPCB](https://github.com/Gondolindrim/KeebsPCB)
+* [The Mad Hatter](https://github.com/raphaelfaria/mad-hatter)
 * [Acheron Library](https://github.com/Gondolindrim/acheronLibrary)
